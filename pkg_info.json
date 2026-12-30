@@ -1,0 +1,8 @@
+{
+  "filename": "rta10transcriptcluster.db_8.8.0.tar.gz",
+  "maintainer": "Biocore Package Maintainer <maintainer@bioconductor.org>",
+  "package": "rta10transcriptcluster.db",
+  "source_ver": "src/contrib/rta10transcriptcluster.db_8.8.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/rta10transcriptcluster.db_8.8.0.tar.gz",
+  "version": "8.8.0"
+}
